@@ -1,0 +1,129 @@
+.qualities {
+  display: flex;
+  flex-direction: column;
+  padding: 60px 40px;
+  gap: 40px;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #fdfdfd, #f6f8fc);
+}
+
+/* Heading */
+.qualities h2 {
+  font-size: 32px;
+  text-align: center;
+  color: #2D0F77;
+  margin-top: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.qualities h2 u {
+  text-decoration: none;
+  border-bottom: 3px solid #ff7e29;
+  padding-bottom: 6px;
+  border-radius: 2px;
+}
+
+/* Row container */
+.onerow {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Card */
+.q-card {
+  background: #fff;
+  width: 300px;
+  padding: 25px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: all 0.35s ease;
+  cursor: pointer;
+  border-top: 4px solid transparent;
+  position: relative;
+}
+
+.q-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(45, 15, 119, 0.12);
+  border-top: 4px solid #ff7e29;
+}
+
+/* Icon circle */
+.iconnn {
+  background: rgba(45, 15, 119, 0.1);
+  color: #2D0F77;
+  font-size: 34px;
+  padding: 16px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.q-card:hover .iconnn {
+  background: #ff7e29;
+  color: #fff;
+}
+
+/* Title */
+.q-card h3 {
+  font-size: 22px;
+  color: #2D0F77;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+/* Description */
+.q-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #444;
+  max-width: 250px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .onerow {
+    gap: 20px;
+  }
+  .q-card {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+@media (max-width: 450px) {
+  .qualities {
+    padding: 30px 15px;
+    gap: 25px;
+  }
+  .qualities h2 {
+    font-size: 24px;
+  }
+  .q-card {
+    padding: 20px 15px;
+  }
+  .iconnn {
+    font-size: 26px;
+    padding: 12px;
+  }
+  .q-card h3 {
+    font-size: 18px;
+  }
+  .q-card p {
+    font-size: 14px;
+  }
+}

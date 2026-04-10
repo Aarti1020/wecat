@@ -1,0 +1,126 @@
+.reviewdiv {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px;
+  background: #f9fafc;
+}
+
+.reviewdiv h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #2D0F77;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.reviewdiv h2 u {
+  text-decoration: none;
+  border-bottom: 3px solid orange;
+  padding-bottom: 4px;
+}
+
+.grow {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+/* Review card */
+.reviews {
+  flex: 1 1 260px;
+  max-width: 340px;
+  background: linear-gradient(145deg, #ffffff, #f3f6ff);
+  border-radius: 18px;
+  padding: 30px 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.reviews:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 14px 26px rgba(0,0,0,0.15);
+}
+
+.icon-img {
+  width: 40px;
+  margin-bottom: 15px;
+  opacity: 0.9;
+}
+
+.reviews p {
+  font-size: 15px;
+  font-style: italic;
+  color: #444;
+  margin: 12px 0 20px 0;
+  line-height: 1.6;
+  min-height: 90px;
+  position: relative;
+}
+
+.reviews p::before,
+.reviews p::after {
+  content: '"';
+  font-size: 22px;
+  color: orange;
+  font-weight: bold;
+}
+
+.ratingicon {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 15px;
+  color: #f5a623;
+  font-size: 18px;
+}
+
+.review-img {
+  width: 95px;
+  height: 95px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #2D0F77;
+  margin-bottom: 12px;
+  box-shadow: 0px 6px 14px rgba(45, 15, 119, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.reviews:hover .review-img {
+  transform: scale(1.05);
+  box-shadow: 0px 8px 20px rgba(45, 15, 119, 0.5);
+}
+
+.reviews h3 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #222;
+  margin-top: 5px;
+}
+
+@media (max-width: 450px) {
+  .reviewdiv {
+    padding: 30px 15px;
+  }
+  .grow {
+    gap: 20px;
+  }
+  .reviews {
+    width: 100%;
+    padding: 20px;
+  }
+  .reviews p {
+    font-size: 14px;
+    min-height: auto;
+  }
+  .review-img {
+    width: 80px;
+    height: 80px;
+  }
+}

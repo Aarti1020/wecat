@@ -1,0 +1,114 @@
+.strategydiv {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background: #f9fafb;
+}
+
+.strategydiv h2 {
+  font-size: 32px;
+  text-align: center;
+  color: #2D0F77;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.strategydiv h2 u {
+  text-decoration: none;
+  border-bottom: 3px solid orange;
+  padding-bottom: 4px;
+}
+
+.mystrategy {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  width: 100%;
+  max-width: 1100px;
+}
+
+.strategy {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex: 1 1 20px;
+  min-width: 250px;
+  background: linear-gradient(145deg, #ffffff, #f1f4ff);
+  padding: 20px 25px;
+  border-radius: 16px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s ease;
+  cursor: pointer;
+}
+
+.strategy:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(45, 15, 119, 0.15);
+  border: 1.5px solid orange;
+}
+
+/* Icon badge */
+.micon {
+  font-size: 32px;
+  color: #2D0F77;
+  background: #ffffff;
+  border-radius: 50%;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Text section */
+.side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.side h3 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2D0F77;
+  margin: 0;
+}
+
+.side p {
+  font-size: 15px;
+  color: #666;
+  margin-top: 5px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+  .mystrategy {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .strategy {
+    width: 100%;
+    max-width: 350px;
+    height: 100px;
+    justify-content: center;
+    gap: 40px;
+  }
+
+  .micon {
+    font-size: 28px;
+    padding: 12px;
+  }
+
+  .side h3 {
+    font-size: 24px;
+  }
+
+  .side p {
+    font-size: 14px;
+  }
+}

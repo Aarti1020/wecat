@@ -1,0 +1,119 @@
+.process1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+  background: linear-gradient(180deg, #fdfdfd, #f7f9fc);
+}
+
+/* Heading */
+.process1 h2 {
+  font-size: 32px;
+  text-align: center;
+  color: #2D0F77;
+  margin-bottom: 40px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.process1 h2 u {
+  text-decoration: none;
+  border-bottom: 3px solid #ff7e29;
+  padding-bottom: 6px;
+  border-radius: 2px;
+}
+
+/* Wrapper for process steps */
+.processdiv {
+  display: flex;
+  gap: 50px;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 1200px;
+}
+
+/* Individual step */
+.myprocess {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 220px;
+  padding: 20px 15px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0px 6px 18px rgba(0,0,0,0.06);
+  transition: all 0.35s ease;
+  cursor: pointer;
+}
+
+.myprocess:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 12px 28px rgba(45,15,119,0.12);
+}
+
+/* Icon styling */
+.myicon {
+  font-size: 60px;
+  background: linear-gradient(135deg, #2D0F77, #7a45ff);
+  color: #fff;
+  padding: 20px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.myprocess:hover .myicon {
+  background: linear-gradient(135deg, #ff7e29, #ffb366);
+  transform: scale(1.1);
+}
+
+/* Step title */
+.myprocess h4 {
+  font-size: 18px;
+  margin-top: 8px;
+  color: #2D0F77;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .processdiv {
+    gap: 25px;
+  }
+  .myprocess {
+    width: 45%;
+  }
+}
+
+@media (max-width: 450px) {
+  .process1 {
+    padding: 30px 15px;
+  }
+  .process1 h2 {
+    font-size: 24px;
+    margin-bottom: 25px;
+  }
+  .processdiv {
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    align-items: center;
+  }
+  .myprocess {
+    width: 100%;
+    max-width: 300px;
+    padding: 20px;
+  }
+  .myicon {
+    font-size: 50px;
+    padding: 16px;
+  }
+  .myprocess h4 {
+    font-size: 16px;
+  }
+}

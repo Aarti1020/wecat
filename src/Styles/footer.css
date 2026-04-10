@@ -1,0 +1,120 @@
+.footer {
+  background-color: #f7f7f7;
+  padding: 40px 20px;
+  border-top: 2px solid #eee;
+}
+
+.in-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.myalert h2 {
+  color: #3A0D2E;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.in-myalert {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.getalerts {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  color: #333;
+  text-transform: uppercase;
+}
+
+.getalerts:hover {
+  color: #2D0F77;
+}
+
+.support h2,
+.legalities h2 {
+  color: #3A0D2E;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.in-support {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+
+}
+
+.in-support a {
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.in-support a:hover {
+  color: #2D0F77;
+}
+
+.legalities {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+  color: #444;
+}
+
+.onme {
+  background-color: #ff7e29;
+  color: white;
+  font-size: 14px;
+  text-align: center;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.onme:hover {
+  background-color: #e46f22;
+}
+.symbol{
+  font-size: 15px;
+  min-width: 20px;
+  margin-top: 5px;
+}
+.mytags{
+  font-size: 15px;
+  min-width: 15px;
+}
+
+@media (max-width: 600px) {
+  .in-footer {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .myalert h2 {
+    font-size: 18px;
+  }
+
+  .getalerts p {
+    font-size: 13px;
+  }
+
+  .support h2,
+  .legalities h2 {
+    font-size: 16px;
+  }
+
+  .onme {
+    width: 100%;
+  }
+}

@@ -1,0 +1,137 @@
+.about {
+  display: flex;
+  flex-direction: column;
+  padding: 60px 80px;
+  gap: 30px;
+  background: linear-gradient(180deg, #fafafa, #f0f2f7);
+  border-radius: 16px;
+}
+
+/* Heading */
+.about h2 {
+  font-size: 34px;
+  color: #2D0F77;
+  text-align: center;
+  font-weight: 700;
+  margin-top: 10px;
+  position: relative;
+  letter-spacing: 1px;
+}
+
+.about h2 u {
+  text-decoration: none;
+  border-bottom: 3px solid #ff7e29;
+  padding-bottom: 6px;
+  border-radius: 2px;
+}
+
+/* Sub-heading */
+.in-about h3 {
+  font-size: 26px;
+  color: #2D0F77;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* Paragraph */
+.in-about p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #444;
+  text-align: justify;
+  margin: 0 auto;
+
+}
+
+/* Features grid */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+  width: 100%;
+}
+
+/* Feature cards */
+.in-data {
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 14px;
+  text-align: center;
+  border: 1.5px solid transparent;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  transition: all 0.35s ease;
+  position: relative;
+}
+
+/* Hover effect */
+.in-data:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(45, 15, 119, 0.2);
+  border: 1.5px solid #ff7e29;
+}
+
+.icon {
+  font-size: 80px;
+  color: #fff;
+  background: linear-gradient(135deg, #2D0F77, #5b3bb2);
+  border-radius: 50%;
+  padding: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.in-data:hover .icon {
+  transform: scale(1.1);
+  background: linear-gradient(135deg, #ff7e29, #ff9966);
+}
+
+/* Text inside features */
+.in-data p {
+  font-size: 17px;
+  margin: 0;
+  color: #2D0F77;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .about {
+    padding: 40px 25px;
+  }
+  .features {
+    gap: 20px;
+  }
+  .in-about p {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 450px) {
+  .about {
+    padding: 20px 15px;
+  }
+  .about h2 {
+    font-size: 26px;
+  }
+  .in-about h3 {
+    font-size: 20px;
+  }
+  .in-about p {
+    font-size: 15px;
+  }
+  .features {
+    gap: 15px;
+    margin-top: 20px;
+  }
+  .in-data {
+    padding: 20px;
+  }
+  .icon {
+    font-size: 50px;
+    padding: 12px;
+  }
+}
